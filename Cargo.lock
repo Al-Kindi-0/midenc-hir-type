@@ -43,9 +43,8 @@ dependencies = [
 
 [[package]]
 name = "miden-serde-utils"
-version = "0.26.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "51113512f5aa37f136ed1e2f63981ecb5edb52f8972c2cfd3891cf8137308db8"
+version = "0.27.0"
+source = "git+https://github.com/0xMiden/crypto.git?branch=al-blakeg-final#a8cb932806cb3052c69ff85e23ca945940d612bc"
 dependencies = [
  "p3-field",
  "p3-goldilocks",
