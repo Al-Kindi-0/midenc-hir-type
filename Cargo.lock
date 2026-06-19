@@ -44,7 +44,7 @@ dependencies = [
 [[package]]
 name = "miden-serde-utils"
 version = "0.27.0"
-source = "git+https://github.com/0xMiden/crypto.git?branch=al-blakeg-final#a8cb932806cb3052c69ff85e23ca945940d612bc"
+source = "git+https://github.com/0xMiden/crypto.git?branch=al-blakeg-finalizer-matrix#834de6206ff0090bac8023c3bc416b9eceecad77"
 dependencies = [
  "p3-field",
  "p3-goldilocks",
